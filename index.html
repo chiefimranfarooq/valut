@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Personal Vault</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="login-container">
+      <div class="login-card">
+        <h1>Welcome Back</h1>
+        <p>Please enter your PIN to access your documents.</p>
+        <form id="login-form">
+          <input
+            type="password"
+            id="pin-input"
+            placeholder="Enter PIN"
+            maxlength="4"
+            autofocus
+            required
+          />
+          <button type="submit">Access Vault</button>
+        </form>
+        <p id="error-message" class="error hidden">
+          Incorrect PIN. Please try again.
+        </p>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
